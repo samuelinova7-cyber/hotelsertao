@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Sertão",
+  "description": "Elegância e hospitalidade no coração de Águas Belas - PE desde 2005. Acomodações confortáveis, café da manhã regional e atendimento sertanejo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

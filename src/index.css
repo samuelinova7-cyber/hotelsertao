@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-sertao: #F7F3ED;
+    --card-sertao: #FAF8F5;
+    --dark-sertao: #3A2E26;
+    --gold-sertao: #C18A44;
+    --green-sertao: #2D5A27;
+    --border-sertao: #D4C4B5;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #F7F3ED;
+    color: #3A2E26;
+  }
+
+  h1, h2, h3, .font-serif, .font-editorial {
+    font-family: 'Newsreader', Georgia, serif;
+  }
+}
+
+/* Custom styles for editorial aesthetic */
+.font-sans-editorial {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-serif-editorial {
+  font-family: 'Newsreader', Georgia, serif;
+}
+
+/* Smooth custom scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F3ED;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4C4B5;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C18A44;
+}
+
+/* Pulse animation for WhatsApp badge */
+@keyframes softPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 12px rgba(37, 211, 102, 0);
+  }
+}
+
+.whatsapp-pulse {
+  animation: softPulse 2.5s infinite ease-in-out;
+}
+
